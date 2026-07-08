@@ -1,34 +1,38 @@
 # Hi, I'm Bhoomika M 👋
 
-🎓 AIML Student  
-💻 Aspiring AI Engineer  
-🚀 Currently building projects in Python, Machine Learning & GenAI  
-📍 India  
+🎓 AI & ML Engineering Student  
+🌟 Google Student Ambassador 2026  
+🤖 Aspiring AI & GenAI Engineer  
+💻 Currently building projects in Python, Machine Learning & GenAI  
+📍 India
 
 ---
 
-## 🔧 Skills I'm Building
+## 🚀 Skills
 - Python
 - NumPy
 - Pandas
-- Machine Learning (Scikit-learn)
+- Scikit-learn
 - Deep Learning (Basics)
 - Git & GitHub
 
 ---
 
-## 📌 Current Focus
-- Strengthening Python fundamentals
-- Building ML projects
-- Learning GenAI step by step
+## 📂 Featured Projects
+- 📚 Book Recommendation System (KNN)
+- 📧 Spam Email Classifier
+- 🖼️ Image Classification using CNN
 
 ---
 
-## 🎯 Career Goal
-To become an AI Engineer and build impactful AI solutions.
+## 🌱 Currently Learning
+- Generative AI
+- LangChain
+- Prompt Engineering
+- TensorFlow
 
 ---
 
-## 📫 Connect With Me
-- LinkedIn: (https://www.linkedin.com/in/bhoomika-m-ba48b835b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- GitHub: https://github.com/bhoomika-mahesh
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/bhoomika-m-ba48b835b?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: bhoomikamahesh10@gmail.com
